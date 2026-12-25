@@ -1,0 +1,144 @@
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 22px 6%;
+    }
+
+    .hero-content {
+        padding: 50px 0;
+    }
+
+    .hero h1 {
+        font-size: clamp(70px, 15vw, 110px);
+    }
+
+    .hero-sticker {
+        font-size: 45px;
+    }
+
+    .sticker-left {
+        left: -2%;
+    }
+
+    .sticker-right {
+        right: -2%;
+    }
+
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    .hero {
+        padding: 20px 5%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .nav-label {
+        font-size: 9px;
+        padding: 8px 11px;
+    }
+
+    .hero-content {
+        padding: 40px 0;
+    }
+
+    .birthday-tag {
+        font-size: 10px;
+        padding: 10px 13px;
+        gap: 5px;
+    }
+
+    .hero h1 {
+        font-size: clamp(65px, 17vw, 85px);
+        letter-spacing: -3px;
+        margin-top: 25px;
+    }
+
+    .hero-subtitle {
+        gap: 8px;
+        margin-top: 22px;
+    }
+
+    .hero-subtitle p {
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    .subtitle-line {
+        width: 22px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+        padding: 0 10px;
+    }
+
+    .start-button {
+        font-size: 14px;
+        padding: 15px 25px;
+    }
+
+    .hero-sticker {
+        font-size: 32px;
+    }
+
+    .sticker-left {
+        top: 18%;
+        left: 0;
+    }
+
+    .sticker-right {
+        top: 12%;
+        right: 0;
+    }
+
+    .decoration {
+        font-size: 24px;
+    }
+
+    .hero-bottom {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .envelope-wrapper {
+        width: 290px;
+        height: 370px;
+    }
+
+    .envelope {
+        width: 270px;
+        height: 175px;
+    }
+
+    .letter-paper {
+        height: 250px;
+        padding: 15px;
+    }
+
+    .paper-content {
+        font-size: 10px;
+    }
+
+    .paper-content h3 {
+        font-size: 17px;
+    }
+
+    .envelope.open .letter-paper {
+        transform: translateY(-160px);
+    }
+}
